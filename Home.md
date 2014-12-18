@@ -1,1 +1,5 @@
-Homepage. This wiki is probably a good place to discuss things, set out a list of features to achieve, and document what has already been done.
+## COP 1.6.02 Engine Modifications
+
+1. Standards and Conventions
+2. Build Instructions
+3. List of Changes
