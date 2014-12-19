@@ -1,4 +1,5 @@
 ## Core
+* **LuaJIT-1.1.8**  
 
 ## Visual
 
@@ -22,4 +23,5 @@
 * **debug** - LUA standard debug library. Start program with -dbg key  
 
 ## Engine Tweaks
-* **first person death camera** - can be turned of in build_config_defines.h
+* **first person death camera** - can be turned of in build_config_defines.h  
+* **"cannot find rank for" fix**
