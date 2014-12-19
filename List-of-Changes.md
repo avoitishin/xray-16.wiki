@@ -2,6 +2,8 @@
 * **LuaJIT-1.1.8**  
 
 ## Visual
+* **sun direction fix**   
+* **skybox stretch fix**  
 
 ## Scripts
 
@@ -24,4 +26,8 @@
 
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h  
-* **"cannot find rank for" fix**
+* **"cannot find rank for" fix**   
+
+## Console Commands
+* **fov** - set camera FOV
+* **hud_fov** - set HUD FOV  
