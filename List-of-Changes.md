@@ -15,7 +15,8 @@
 * **mouse_wheel(int direction)** - direction is 120 for wheel up and -120 for wheel down
 * **item_to_ruck(gameobject obj)** - also fires at new game and level changes  
 * **item_to_slot(gameobject obj)** - also fires at new game and level changes  
-* **item_to_belt(gameobject obj)** - also fires at new game and level changes  
+* **item_to_belt(gameobject obj)** - also fires at new game and level changes
+* **hit(obj, amount, local_direction, who, bone_index)** - actor hit callback  
 
 #### Functions:
 * **log1(string msg)**  
