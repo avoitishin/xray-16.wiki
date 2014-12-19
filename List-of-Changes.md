@@ -14,5 +14,12 @@
 * **item_to_slot(gameobject obj)** - also fires at new game and level changes  
 * **item_to_belt(gameobject obj)** - also fires at new game and level changes  
 
+#### Functions:
+* **log1(string msg)**  
+* **flush()** - write log file to disk
+
+#### Libraries:
+* **debug** - LUA standard debug library. Start program with -dbg key  
+
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h
