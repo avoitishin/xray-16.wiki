@@ -33,7 +33,7 @@
 * **hud_fov** - set HUD FOV  
 * **g_god** - Start program with -dbg key  
 * **g_unlimitedammo** - Start program with -dbg key   
-* **jump_to_level ** - Start program with -dbg key  
+* **jump_to_level** - Start program with -dbg key  
 * **run_script** - execute script. Start program with -dbg key   
 * **run_string** - execute LUA code. Start program with -dbg key  
 * **time_factor** - Start program with -dbg key  
