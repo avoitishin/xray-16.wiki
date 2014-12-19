@@ -38,4 +38,8 @@
 * **run_script** - execute script. Start program with -dbg key   
 * **run_string** - execute LUA code. Start program with -dbg key  
 * **time_factor** - Start program with -dbg key  
-* **ph_gravity** - control gravity. Start program with -dbg key  
+* **ph_gravity** - control gravity. Start program with -dbg key 
+
+## Program Start Keys  
+* **-skiplogo** - skip NVIDIA and ATI videos  
+* **-dbg** - enable debug features (can be used in release to help debugging)   
