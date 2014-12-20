@@ -8,22 +8,22 @@
 ## Scripts
 
 #### Callbacks:  
-* **key_press(int key)**  
-* **key_release(int key)** - disabled in build_config_defines.h. Only enable if needed  
-* **key_hold(int key)** - disabled in build_config_defines.h. Only enable if needed  
-* **mouse_move(int x, int y)** - disabled in build_config_defines.h. Only enable if needed  
-* **mouse_wheel(int direction)** - direction is 120 for wheel up and -120 for wheel down
-* **item_to_ruck(gameobject obj)** - also fires at new game and level changes  
-* **item_to_slot(gameobject obj)** - also fires at new game and level changes  
-* **item_to_belt(gameobject obj)** - also fires at new game and level changes
-* **actor hit(obj, amount, local_direction, who, bone_index)** - actor hit callback  
+* `key_press(int key)`  
+* `key_release(int key)` - disabled in build_config_defines.h. Only enable if needed  
+* `key_hold(int key)` - disabled in build_config_defines.h. Only enable if needed  
+* `mouse_move(int x, int y)` - disabled in build_config_defines.h. Only enable if needed  
+* `mouse_wheel(int direction)` - direction is 120 for wheel up and -120 for wheel down
+* `item_to_ruck(gameobject obj)` - also fires at new game and level changes  
+* `item_to_slot(gameobject obj)` - also fires at new game and level changes  
+* `item_to_belt(gameobject obj)` - also fires at new game and level changes
+* `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback  
 
 #### Functions:
-* **log1(string msg)**  
-* **flush()** - write log file to disk
+* `log1(string msg)` - write msg to log
+* `flush()` - write log file to disk
 
 #### Libraries:
-* **debug** - LUA standard debug library. Start program with -dbg key  
+* `debug` - LUA standard debug library. Start program with -dbg key  
 
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h  
