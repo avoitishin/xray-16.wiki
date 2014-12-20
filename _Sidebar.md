@@ -6,3 +6,4 @@
     &nbsp;&nbsp;- Visual  
     &nbsp;&nbsp;- Engine Tweaks   
     &nbsp;&nbsp;- [Core](https://github.com/avoitishin/xray-16/wiki/List-of-Changes#core)   
+    &nbsp;&nbsp;- [Start Keys](https://github.com/avoitishin/xray-16/wiki/List-of-Changes#program-start-keys)
