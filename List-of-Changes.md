@@ -28,6 +28,7 @@
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h  
 * **"cannot find rank for" fix**   
+* **"Error in stalker with visual" fix**
 
 ## Console Commands
 * **fov** - set camera FOV
