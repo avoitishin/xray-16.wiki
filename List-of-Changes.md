@@ -27,28 +27,23 @@
 ##### level namespace  
 * `CScriptGameObject get_target_obj()` - get the target game_object at crosshair  
 * `float get_target_dist()` - get distance to the object at crosshair  
-* `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object 
 * `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (@revolucas - please add details and use cases for this)  
 
+##### class alife_simulator
+* `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
+
 ##### class ini_file  
-* `w_bool` - (@revolucas - please add details i.e. description, return type, args, for new methods below)
-* `w_color`    
-* `w_fcolor`   
-* `w_float`  
-* `w_vector2`  
-* `w_vector`  
-* `w_s16`  
-* `w_s32`  
-* `w_s64`  
-* `w_s8`  
-* `w_string`  
-* `w_u16`  
-* `w_u32`  
-* `w_u64`  
-* `w_u8`  
-* `save_as`  
-* `save_at_end`  
-* `remove_line`  
+* `w_bool(section,line,variable,comment)`   
+* `w_float(section,line,variable,comment)`  
+* `w_vector2(section,line,variable,comment)`  
+* `w_vector(section,line,variable,comment)`  
+* `w_s32(section,line,variable,comment)`    
+* `w_u32(section,line,variable,comment)`
+* `w_string(section,line,variable,comment)`  
+* `save_as(filename)`          - Saves ini as filename string [ex. ini:save_as("misc\\plugins.ltx") ]
+* `save_at_end(boolean)`       - Whether file should be saved when deconstructed
+* `remove_line(section,line)`  - Remove a line
+* `section_count()`            - Returns the number of existing sections
 
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
