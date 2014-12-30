@@ -33,7 +33,7 @@
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
 ##### class ini_file 
-* `ini_file(string,bool bReadOnly = true)` -Extended ability to disable the default bReadOnly flag
+* `ini_file(string,bool bReadOnly = true)` -Exposed bReadOnly flag to allow writing
 * `w_bool(section,line,variable,comment)` 
 * `w_color(section,line,variable,comment)` 
 * `w_fcolor(section,line,variable,comment)` 
