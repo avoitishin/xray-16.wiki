@@ -32,7 +32,8 @@
 ##### class alife_simulator
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
-##### class ini_file  
+##### class ini_file 
+* `ini_file(string,bool bReadOnly = true)` -Extended ability to disable the default bReadOnly flag
 * `w_bool(section,line,variable,comment)` 
 * `w_color(section,line,variable,comment)` 
 * `w_fcolor(section,line,variable,comment)` 
@@ -50,10 +51,10 @@
 * `w_u64(section,line,variable,comment)`
 * `w_string(section,line,variable,comment)`  
 * `save_as(filename)`          - Saves ini as filename string
-* `save_at_end(boolean)`       - Whether file should be saved when deconstructed
+* `save_at_end(bool)`       - Whether file should be saved when deconstructed
 * `remove_line(section,line)`  - Remove a line
 * `section_count()`            - Returns the number of existing sections
-* `set_override_names(boolean)` - Allow overwriting of existing data
+* `set_override_names(bool)` - Allow overwriting of existing data
 
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
