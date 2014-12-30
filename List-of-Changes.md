@@ -54,6 +54,7 @@
 * `remove_line(section,line)`  - Remove a line
 * `section_count()`            - Returns the number of existing sections
 * `set_override_names(boolean)` - Allow overwriting of existing data
+
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
 
