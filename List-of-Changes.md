@@ -33,18 +33,27 @@
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
 ##### class ini_file  
-* `w_bool(section,line,variable,comment)`   
+* `w_bool(section,line,variable,comment)` 
+* `w_color(section,line,variable,comment)` 
+* `w_fcolor(section,line,variable,comment)` 
 * `w_float(section,line,variable,comment)`  
-* `w_vector2(section,line,variable,comment)`  
-* `w_vector(section,line,variable,comment)`  
-* `w_s32(section,line,variable,comment)`    
+* `w_fvector2(section,line,variable,comment)`  
+* `w_fvector3(section,line,variable,comment)`  
+* `w_fvector4(section,line,variable,comment)` 
+* `w_s8(section,line,variable,comment)`   
+* `w_s16(section,line,variable,comment)`   
+* `w_s32(section,line,variable,comment)`   
+* `w_s64(section,line,variable,comment)` 
+* `w_u8(section,line,variable,comment)`   
+* `w_u16(section,line,variable,comment)`
 * `w_u32(section,line,variable,comment)`
+* `w_u64(section,line,variable,comment)`
 * `w_string(section,line,variable,comment)`  
 * `save_as(filename)`          - Saves ini as filename string
 * `save_at_end(boolean)`       - Whether file should be saved when deconstructed
 * `remove_line(section,line)`  - Remove a line
 * `section_count()`            - Returns the number of existing sections
-
+* `set_override_names(boolean)` - Allow overwriting of existing data
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
 
