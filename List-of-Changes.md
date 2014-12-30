@@ -40,7 +40,7 @@
 * `w_s32(section,line,variable,comment)`    
 * `w_u32(section,line,variable,comment)`
 * `w_string(section,line,variable,comment)`  
-* `save_as(filename)`          - Saves ini as filename string [ex. ini:save_as("misc\\plugins.ltx") ]
+* `save_as(filename)`          - Saves ini as filename string
 * `save_at_end(boolean)`       - Whether file should be saved when deconstructed
 * `remove_line(section,line)`  - Remove a line
 * `section_count()`            - Returns the number of existing sections
