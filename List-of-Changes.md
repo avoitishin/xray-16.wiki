@@ -19,8 +19,36 @@
 * `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback  
 
 #### Functions:
+##### global namespace  
 * `log1(string msg)` - write msg to log
 * `flush()` - write log file to disk
+* `CScriptIniFile reload_system_ini()` - reload system ini from scripts  
+
+##### level namespace  
+* `CScriptGameObject get_target_obj()` - get the target game_object at crosshair  
+* `float get_target_dist()` - get distance to the object at crosshair  
+* `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object 
+* `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (@revolucas - please add details and use cases for this)  
+
+##### class ini_file  
+* `w_bool` - (@revolucas - please add details i.e. description, return type, args, for new methods below)
+* `w_color`    
+* `w_fcolor`   
+* `w_float`  
+* `w_vector2`  
+* `w_vector`  
+* `w_s16`  
+* `w_s32`  
+* `w_s64`  
+* `w_s8`  
+* `w_string`  
+* `w_u16`  
+* `w_u32`  
+* `w_u64`  
+* `w_u8`  
+* `save_as`  
+* `save_at_end`  
+* `remove_line`  
 
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
@@ -29,6 +57,8 @@
 * **first person death camera** - can be turned of in build_config_defines.h  
 * **"cannot find rank for" fix**   
 * **"Error in stalker with visual" fix**
+* **Condition check to see if member is visible_now before transferring enemy through `CAI_Stalker::process_enemies` to prevent omniscient detection**  
+* **Support for `rpm_mode_2` and `cycle_down` variables for weapon configs; used to emulate Abakan/AN-94's 1800 rpm two-shot burst and the cycle down to 600 RPM**  
 
 ## Console Commands
 * **fov** - set camera FOV
