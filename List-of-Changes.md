@@ -36,62 +36,62 @@
 Below are test cases for the game_object class. (eg. obj:is_stalker() )
 * `bool is_actor()`
 * `bool is_ammo()`
+* `bool is_anomaly()`
 * `bool is_antirad()`
 * `bool is_artefact()`
+* `bool is_bottle_item()`
 * `bool is_custom_monster()`
 * `bool is_entity_alive()`
+* `bool is_explosive()`
+* `bool is_food_item()`
 * `bool is_game_object()`
+* `bool is_grenade()`
+* `bool is_grenade_launcher()`
 * `bool is_helicopter()`
+* `bool is_hud_item()`
+* `bool is_inventory_box()`
 * `bool is_inventory_item()`
 * `bool is_inventory_owner()`
-* `bool is_weapon()`
 * `bool is_medkit()`
+* `bool is_missle()`
+* `bool is_monster()`
 * `bool is_outfit()`
+* `bool is_physics_shell_holder()`
+* `bool is_projector()`
 * `bool is_scope()`
+* `bool is_script_zone()`
 * `bool is_silencer()`
-* `bool is_grenade_launcher()`
-* `bool is_weapon_magazined()`
 * `bool is_space_restrictor()`
 * `bool is_stalker()`
-* `bool is_anomaly()`
-* `bool is_monster()`
-* `bool is_explosive()`
-* `bool is_script_zone()`
-* `bool is_projector()`
-* `bool is_trader()`
-* `bool is_hud_item()`
-* `bool is_food_item()`
-* `bool is_missle()`
-* `bool is_physics_shell_holder()`
-* `bool is_grenade()`
-* `bool is_bottle_item()`
 * `bool is_torch()`
+* `bool is_trader()`
+* `bool is_weapon()`
 * `bool is_weapon_gl()`
-* `bool is_inventory_box()`
+* `bool is_weapon_magazined()`
 
 ##### class ini_file 
 * `ini_file(string,bool bReadOnly = true)` -Exposed bReadOnly flag to allow writing
-* `w_bool(section,line,variable,comment)` 
-* `w_color(section,line,variable,comment)` 
-* `w_fcolor(section,line,variable,comment)` 
-* `w_float(section,line,variable,comment)`  
-* `w_fvector2(section,line,variable,comment)`  
-* `w_fvector3(section,line,variable,comment)`  
-* `w_fvector4(section,line,variable,comment)` 
-* `w_s8(section,line,variable,comment)`   
-* `w_s16(section,line,variable,comment)`   
-* `w_s32(section,line,variable,comment)`   
-* `w_s64(section,line,variable,comment)` 
-* `w_u8(section,line,variable,comment)`   
+* `remove_line(section,line)`  - Remove a line
+* `save_as(filename)`          - Saves ini as filename string
+* `save_at_end(bool)`       - Whether file should be saved when deconstructed
+* `section_count()`            - Returns the number of existing sections
+* `set_override_names(bool)` - Allow overwriting of existing data
+* `w_bool(section,line,variable,comment)`
+* `w_color(section,line,variable,comment)`
+* `w_fcolor(section,line,variable,comment)`
+* `w_float(section,line,variable,comment)`
+* `w_fvector2(section,line,variable,comment)`
+* `w_fvector3(section,line,variable,comment)`
+* `w_fvector4(section,line,variable,comment)`
+* `w_s8(section,line,variable,comment)`
+* `w_s16(section,line,variable,comment)`
+* `w_s32(section,line,variable,comment)`
+* `w_s64(section,line,variable,comment)`
+* `w_string(section,line,variable,comment)`
+* `w_u8(section,line,variable,comment)`
 * `w_u16(section,line,variable,comment)`
 * `w_u32(section,line,variable,comment)`
 * `w_u64(section,line,variable,comment)`
-* `w_string(section,line,variable,comment)`  
-* `save_as(filename)`          - Saves ini as filename string
-* `save_at_end(bool)`       - Whether file should be saved when deconstructed
-* `remove_line(section,line)`  - Remove a line
-* `section_count()`            - Returns the number of existing sections
-* `set_override_names(bool)` - Allow overwriting of existing data
 
 #### Libraries:
 * `debug` - LUA standard debug library. Start program with -dbg key  
@@ -105,15 +105,15 @@ Below are test cases for the game_object class. (eg. obj:is_stalker() )
 
 ## Console Commands
 * **fov** - set camera FOV
-* **hud_fov** - set HUD FOV  
-* **g_god** - Start program with -dbg key  
-* **g_unlimitedammo** - Start program with -dbg key   
-* **jump_to_level** - Start program with -dbg key  
-* **run_script** - execute script. Start program with -dbg key   
-* **run_string** - execute LUA code. Start program with -dbg key  
-* **time_factor** - Start program with -dbg key  
+* **g_god** - Start program with -dbg key
+* **g_unlimitedammo** - Start program with -dbg key
+* **hud_fov** - set HUD FOV
+* **jump_to_level** - Start program with -dbg key
 * **ph_gravity** - control gravity. Start program with -dbg key 
+* **run_script** - execute script. Start program with -dbg key
+* **run_string** - execute LUA code. Start program with -dbg key
+* **time_factor** - Start program with -dbg key
 
-## Program Start Keys  
-* **-skiplogo** - skip NVIDIA and ATI videos  
+## Program Start Keys
 * **-dbg** - enable debug features (can be used in release to help debugging)   
+* **-skiplogo** - skip NVIDIA and ATI videos  
