@@ -32,6 +32,43 @@
 ##### class alife_simulator
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
+##### class game_object
+Below are test cases for the game_object class.
+* `bool is_actor()`
+* `bool is_ammo()`
+* `bool is_antirad()`
+* `bool is_artefact()`
+* `bool is_custom_monster()`
+* `bool is_entity_alive()`
+* `bool is_game_object()`
+* `bool is_helicopter()`
+* `bool is_inventory_item()`
+* `bool is_inventory_owner()`
+* `bool is_weapon()`
+* `bool is_medkit()`
+* `bool is_outfit()`
+* `bool is_scope()`
+* `bool is_silencer()`
+* `bool is_grenade_launcher()`
+* `bool is_weapon_magazined()`
+* `bool is_space_restrictor()`
+* `bool is_stalker()`
+* `bool is_anomaly()`
+* `bool is_monster()`
+* `bool is_explosive()`
+* `bool is_script_zone()`
+* `bool is_projector()`
+* `bool is_trader()`
+* `bool is_hud_item()`
+* `bool is_food_item()`
+* `bool is_missle()`
+* `bool is_physics_shell_holder()`
+* `bool is_grenade()`
+* `bool is_bottle_item()`
+* `bool is_torch()`
+* `bool is_weapon_gl()`
+* `bool is_inventory_box()`
+
 ##### class ini_file 
 * `ini_file(string,bool bReadOnly = true)` -Exposed bReadOnly flag to allow writing
 * `w_bool(section,line,variable,comment)` 
