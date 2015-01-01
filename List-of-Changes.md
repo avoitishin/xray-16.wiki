@@ -33,7 +33,7 @@
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
 ##### class game_object
-Below are test cases for the game_object class.
+Below are test cases for the game_object class. (eg. obj:is_stalker() )
 * `bool is_actor()`
 * `bool is_ammo()`
 * `bool is_antirad()`
