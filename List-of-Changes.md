@@ -36,7 +36,7 @@
 * `u32 r_begin()` - Works properly now and no longer necessary to use r_seek(2) as a workaround
 
 ##### class game_object
-Below are test cases for the game_object class. (eg. obj:is_stalker() )
+test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `bool is_actor()`
 * `bool is_ammo()`
 * `bool is_anomaly()`
