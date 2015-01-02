@@ -32,6 +32,9 @@
 ##### class alife_simulator
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
+##### class net_packet
+* `u32 r_begin()` - Works properly now and no longer necessary to use r_seek(2) as a workaround
+
 ##### class game_object
 Below are test cases for the game_object class. (eg. obj:is_stalker() )
 * `bool is_actor()`
