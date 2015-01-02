@@ -1,5 +1,6 @@
 ## Core
 * **LuaJIT-1.1.8**  
+* **Spawn Antifreeze** - less lags when large number of objects switch online. Credits to **alpet** who originally implemented this for SOC. Can be enabled/disabled with `SPAWN_ANTIFREEZE` build define.
 
 ## Visual
 * **sun direction fix**   
