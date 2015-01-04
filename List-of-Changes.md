@@ -21,23 +21,23 @@
 * `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback  
 
 #### Functions:
-##### global namespace  
+**global** namespace  
 * `log1(string msg)` - write msg to log
 * `flush()` - write log file to disk
 * `CScriptIniFile reload_system_ini()` - reload system ini from scripts  
 
-##### level namespace  
+**level** namespace  
 * `CScriptGameObject get_target_obj()` - get the target game_object at crosshair  
 * `float get_target_dist()` - get distance to the object at crosshair  
 * `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (@revolucas - please add details and use cases for this)  
 
-##### class alife_simulator
+**alife_simulator** class
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
 
-##### class net_packet
+**net_packet** class  
 * `u32 r_begin()` - Works properly now and no longer necessary to use r_seek(2) as a workaround
 
-##### class game_object
+**game_object** class  
 test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `bool is_actor()`
 * `bool is_ammo()`
@@ -74,7 +74,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `bool is_weapon_gl()`
 * `bool is_weapon_magazined()`
 
-##### class ini_file 
+**ini_file** class  
 * `ini_file(string,bool bReadOnly = true)` -Exposed bReadOnly flag to allow writing
 * `remove_line(section,line)`  - Remove a line
 * `save_as(filename)`          - Saves ini as filename string
