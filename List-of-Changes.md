@@ -103,7 +103,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `lfs` - [lua file system](http://keplerproject.github.io/luafilesystem/) (add `require("lua_extensions")` in your scripts)  
 * `marshal` - [lua marshal](https://github.com/richardhundt/lua-marshal) serialization library (add `require("lua_extensions") `local marshal = require "marshal"`)    
 
-##### string library extensions (by RVP)
+**string** library extensions (by RVP)
 
 * `trim` - trim whitespaces on both sides  
 * `trim_r` - trim whitespaces on right  
