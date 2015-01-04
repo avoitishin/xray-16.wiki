@@ -108,7 +108,19 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `trim` - trim whitespaces on both sides  
 * `trim_r` - trim whitespaces on right  
 * `trim_l` - trim whitespaces on left  
-* `trim_w` - trim word
+* `trim_w` - first word from a string
+
+**math** library extensions (by RVP)  
+
+* `random` - better random number generator  
+* `randomseed` - seeder for above  
+
+**table** library extensions (by RVP)  
+
+* `keys` - return table keys array   
+* `values` - return table values array  
+* `size` - table size (for both array and dictionary)  
+* `random` - get random value from table  
 
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h  
