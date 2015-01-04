@@ -122,6 +122,19 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `size` - table size (for both array and dictionary)  
 * `random` - get random value from table  
 
+**bit** library (by RVP)
+
+* `tobit` - bit to bit  
+* `tohex` - bit to hex  
+* `bnot` - bit not  
+* `band` - bit and  
+* `bor` - bit or  
+* `bxor` - bit bxor  
+* `lshift` - bit left shift  
+* `rshift` - bit right shift     
+* `rol` - bit ROL  
+* `ror` - bit ROR   
+
 ## Engine Tweaks
 * **first person death camera** - can be turned of in build_config_defines.h  
 * **"cannot find rank for" fix**   
