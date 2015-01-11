@@ -23,8 +23,10 @@
 
 #### Functions:
 **global** namespace  
-* `log1(string msg)` - write msg to log
-* `flush()` - write log file to disk
+* `log1(msg, ...)` - log msg and args
+* `flush()` - write log file to disk, will also flush lua log if `LUA_DEBUG_PRINT` is defined
+* `error_log(msg, ...)` - will: log msg and args, print callstack, crash the game
+* `print_stack()` - log callstack
 * `CScriptIniFile reload_system_ini()` - reload system ini from scripts  
 
 **level** namespace  
