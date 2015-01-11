@@ -143,11 +143,11 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `ror` - bit ROR   
 
 ## Engine Tweaks
-* **first person death camera** - can be turned of in build_config_defines.h  
-* **"cannot find rank for" fix**   
-* **"Error in stalker with visual" fix**
-* **Condition check to see if member is visible_now before transferring enemy through `CAI_Stalker::process_enemies` to prevent omniscient detection**  
-* **Support for `rpm_mode_2` and `cycle_down` variables for weapon configs; used to emulate Abakan/AN-94's 1800 rpm two-shot burst and the cycle down to 600 RPM**  
+* First person death camera - can be turned of in build_config_defines.h  
+* Fix for _"cannot find rank for..."_ crash  
+* Fix for _"Error in stalker with visual" crash    
+* Condition check to see if member is visible_now before transferring enemy through `CAI_Stalker::process_enemies` to prevent omniscient detection  
+* Support for `rpm_mode_2` and `cycle_down` variables for weapon configs; used to emulate Abakan/AN-94's 1800 rpm two-shot burst and the cycle down to 600 RPM  
 * new weapon classes (`WeaponCustomAuto` and `WeaponRevolver`)  
 * new (_optional_) weapon animations (`anm_idle_moving_crouch`, `anm_reload_empty`, `anm_reload_empty_w_gl`, `anm_idle_moving_crouch_g`, `anm_idle_moving_crouch_w_gl`, `anm_reload_misfire_w_gl`, `anm_reload_misfire`)
 * new (_optional_) weapon sounds (`snd_reload_empty`, `snd_reload_misfire`)
