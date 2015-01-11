@@ -7,6 +7,10 @@
 * **sun direction fix**   
 * **skybox stretch fix**
 * `r__actor_shadow` - actor shadow on/off  
+* `r__detail_radius` - set detail draw radius (credits to **KD**)  
+* `r__detail_density` - expanded range of values to allow denser detail  
+* `r2_sun_near` - upper value increased to 150  
+* `r__geometry_lod` - upper value increased to 3.0   
 
 ## Scripts
 
