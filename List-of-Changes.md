@@ -1,7 +1,7 @@
 ## Core
 * **LuaJIT-1.1.8**  
 * **Spawn Antifreeze** - less lags when large number of objects switch online. Credits to [alpet](https://github.com/alpet83/) who originally implemented this for SOC. Can be enabled/disabled with `SPAWN_ANTIFREEZE` build define.
-* **ECO Render** - restrict FPS in main menu and videos to prevent video card overheating. Credits to [alpet](https://github.com/alpet83/) who originally implemented this for SOC. Can be enabled/disabled with `ECO_RENDER` build define. **TURNED OFF** as redundant, use `VSYNC_FIX` instead
+* **ECO Render** - restrict FPS in main menu and videos to prevent video card overheating. Credits to [alpet](https://github.com/alpet83/) who originally implemented this for SOC. Can be enabled/disabled with `ECO_RENDER` build define.
 * **VSync Fix** - functional R3 and R4 vsync by [avbaula](https://github.com/avbaula)
 
 ## Visual
@@ -107,7 +107,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `w_u64(section,line,variable,comment)`
 
 #### LUA Libraries and Extensions:
-* `debug` - LUA standard debug library. Start program with -dbg key 
+* `debug` - LUA standard debug library. Start program with -dbg key.  
 * `lfs` - [lua file system](http://keplerproject.github.io/luafilesystem/) (add `require("lua_extensions")` in your scripts)  
 * `marshal` - [lua marshal](https://github.com/richardhundt/lua-marshal) serialization library (add `require("lua_extensions") local marshal = require("marshal")`)    
 
@@ -168,5 +168,6 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * **time_factor** - Start program with -dbg key
 
 ## Program Start Keys
-* **-dbg** - enable debug features (can be used in release to help debugging)   
+* **-dbg** - enable debug features (can be used in release to help debugging)
+* **-dbgact** - enable logging for stalker actions (planner)    
 * **-skiplogo** - skip NVIDIA and ATI videos  
