@@ -154,6 +154,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * new (_optional_) weapon sounds (`snd_reload_empty`, `snd_reload_misfire`)
 * re-enabled `zoom_dof`, `reload_dof`
 * added `reload_empty_dof` (set in weapon config file, just like `zoom_dof`)
+* added ability to define `phantom_section` in configs for psy_dog to allow the possibility to spawn sections other than `phantom_psy_dog`  
 
 
 ## Console Commands
