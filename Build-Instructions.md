@@ -1,9 +1,10 @@
 ## Work in progress  
 
-###Build   
 ####Assumptions
 By default, all libraries mentioned below (except Windows/DirectX SDK) are assumed to be in directory
-defined by `XRAY_16X_LIBS` environment variable. Game root (`$fs_root$`) is assumed to be in directory defined by `XRAY_16X_GAME` environment variable.
+defined by `XRAY_16X_LIBS` environment variable.  
+Game root (will be referred in this guide by _$game_root$_) is assumed to be in directory defined by `XRAY_16X_GAME` environment variable.  
+Repository root where this code is cloned will be referred by _$engine_root$_     
 ####Libraries  
 To build X-Ray Engine you'll need following libraries:
 * OpenAutomate: https://developer.nvidia.com/openautomate
@@ -24,35 +25,27 @@ To build X-Ray Engine you'll need following libraries:
   - replace dxguid.lib with the one from Windows SDK
     (for DirectPlay GUIDs)
 
-Thanks to [@nitrocaster](https://github.com/nitrocaster) you can download all these libraries (except Windows/DirectX SDK) with compiled binaries from here:
-[https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z](https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z)
+Thanks to [@nitrocaster](https://github.com/nitrocaster) you can download all these libraries with compiled binaries (except Windows/DirectX SDK) from here:
+https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z  
 
-Setup:
-------
+
+####Setup:
 - Install S.T.A.L.K.E.R Call of Pripyat
 - Install patch 1.6.02 (only for russian locale, worldwide release should have it included):
   http://cop.stalker-game.ru/?page=patches#2
 - Download and unpack archive with libraries
-- Create _bin_dbg, _bin_mix and _bin_rel folders in the game installation directory
-- Copy following files from bin to _bin_dbg, _bin_mix and _bin_rel:
+- Create bin_dbg and bin_rel folders in _$game_root$_    
+- Copy following files from bin to bin_dbg and bin_rel:
   - dbghelp.dll
   - eax.dll
   - wrap_oal.dll
-- Copy following files from bin to _bin_dbg\dedicated, _bin_mix\dedicated and _bin_rel\dedicated:
+- Copy following files from bin to bin_dbg\dedicated and bin_rel\dedicated:
   - eax.dll
   - wrap_oal.dll
-- For _bin_rel and _bin_mix:
+- For bin_rel:
   - Copy BugTrap.dll from %XRAY_16X_LIBS%BugTrap\Bin
-- For _bin_dbg:
-  - Copy BugTrapD.dll from %XRAY_16X_LIBS%BugTrap\Bin and rename it to BugTrap.dll
-- Create soft link to /gamedata in the game installation directory:
-  $ mklink /D <game installation directory>\gamedata <xray-16 repository root>\res\gamedata  
-- After successful build use xrbinup.cmd to update game binaries:
-  $ xrbinup.cmd "E:\Program Files (x86)\GSC World Publishing\STALKER-COP" %src% dbg  
-- You can create cmd script to update binaries in a single click, for example:
-  @echo off
-  setlocal
-  set src="E:\git\xray-16"
-  set dst="E:\Program Files (x86)\GSC World Publishing\STALKER-COP"
-  call xrbinup.cmd %dst% %src% dbg
-  endlocal
+- For bin_dbg:
+  - Copy BugTrap**D**.dll from %XRAY_16X_LIBS%BugTrap\Bin and rename it to BugTrap.dll
+- Rename bin to bin_org
+- Create soft link to /gamedata in _$game_root$_:
+  `$ mklink /D %XRAY_16X_GAME%gamedata _$engine_root$_\res\gamedata`  
