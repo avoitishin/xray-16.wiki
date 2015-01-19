@@ -48,4 +48,4 @@ https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z
   - Copy BugTrap**D**.dll from %XRAY_16X_LIBS%BugTrap\Bin and rename it to BugTrap.dll
 - Rename bin to bin_org
 - Create soft link to /gamedata in _$game_root$_:
-  `$ mklink /D %XRAY_16X_GAME%gamedata _$engine_root$_\res\gamedata`  
+  `$ mklink /D %XRAY_16X_GAME%gamedata $engine_root$\res\gamedata`  
