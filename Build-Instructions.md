@@ -24,8 +24,8 @@ To build X-Ray Engine you'll need following libraries:
   - replace dxguid.lib with the one from Windows SDK
     (for DirectPlay GUIDs)
 
-You can download all these libraries (except Windows/DirectX SDK) with compiled binaries here:
-https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z
+Thanks to [@nitrocaster](https://github.com/nitrocaster) you can download all these libraries (except Windows/DirectX SDK) with compiled binaries from here:
+[https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z](https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z)
 
 Setup:
 ------
