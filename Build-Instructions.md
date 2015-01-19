@@ -1,5 +1,5 @@
-## Work in progress
-----------
+## Work in progress  
+
 ###Build   
 ####Assumptions
 By default, all libraries mentioned below (except Windows/DirectX SDK) are assumed to be in directory
