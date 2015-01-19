@@ -1,8 +1,10 @@
 ## Work in progress
 
-###Changelog legend  
-* major change   
-~ minor change   
-= bug fix   
-- removed  
-+ added   
+
+###Conventions
+#####Change Log Legend:  
+`* major change`   
+`~ minor change`   
+`= bug fix`   
+`- removed`  
+`+ added`   
