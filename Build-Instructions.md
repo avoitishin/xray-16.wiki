@@ -4,7 +4,7 @@
 ####Assumptions
 By default, all libraries mentioned below (except Windows/DirectX SDK) are assumed to be in directory
 defined by `XRAY_16X_LIBS` environment variable. Game root (`$fs_root$`) is assumed to be in directory defined by `XRAY_16X_GAME` environment variable.
-
+####Libraries  
 To build X-Ray Engine you'll need following libraries:
 * OpenAutomate: https://developer.nvidia.com/openautomate
 * NVAPI: https://developer.nvidia.com/nvapi
