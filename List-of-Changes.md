@@ -5,7 +5,8 @@
 * **VSync Fix** - functional R3 and R4 vsync by [avbaula](https://github.com/avbaula)
 
 ## Visual
-* **sun direction fix**   
+* **sun direction fix** - corrects sun movement direction (E->W)  
+* **sun config** - restores ability to control sun movement from configs (see Atmosfear for examples)     
 * **skybox stretch fix**
 * `r__actor_shadow` - actor shadow on/off  
 * `r__detail_radius` - set detail draw radius (credits to **KD**)  
@@ -37,7 +38,8 @@
 **level** namespace  
 * `CScriptGameObject get_target_obj()` - get the target game_object at crosshair  
 * `float get_target_dist()` - get distance to the object at crosshair  
-* `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (@revolucas - please add details and use cases for this)  
+* `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (for example: can be used for script level changers)  
+* `spawn_item(section, position, level_vertex_id, parent_id, bool return_item)` - can spawn entities like bolts, phantoms, ammo, etc. which normally crash when using `alife():create()`    
 
 **alife_simulator** class
 * `void teleport_obj(id, game_vertex_id, level_vertex_id, position)` - teleport object
@@ -144,7 +146,8 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `ror` - bit ROR   
 
 ## Engine Tweaks
-* First person death camera - can be turned of in build_config_defines.h  
+* First person death camera   
+* Restored collision with dead bodies     
 * Fix for _"cannot find rank for..."_ crash  
 * Fix for _"Error in stalker with visual"_ crash    
 * Condition check to see if member is visible_now before transferring enemy through `CAI_Stalker::process_enemies` to prevent omniscient detection  
