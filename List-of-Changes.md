@@ -110,7 +110,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `w_u64(section,line,variable,comment)`
 
 #### LUA Libraries and Extensions:
-* `debug` - LUA standard debug library. Start program with -dbg key.  
+* `debug` - LUA standard debug library. Start program with -dbg key. On by default with LuaJit 2+   
 * `lfs` - [lua file system](http://keplerproject.github.io/luafilesystem/) (add `require("lua_extensions")` in your scripts)  
 * `marshal` - [lua marshal](https://github.com/richardhundt/lua-marshal) serialization library (add `require("lua_extensions") local marshal = require("marshal")`)    
 
@@ -121,7 +121,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `trim_l` - trim whitespaces on left  
 * `trim_w` - first word from a string
 
-**math** library extensions (by RVP)  
+**math** library extensions (by RVP). Not needed with LuaJit 2+    
 
 * `random` - better random number generator  
 * `randomseed` - seeder for above  
@@ -133,7 +133,7 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `size` - table size (for both array and dictionary)  
 * `random` - get random value from table  
 
-**bit** library (by RVP)
+**bit** library (by RVP). Not needed with LuaJit 2+  
 
 * `tobit` - bit to bit  
 * `tohex` - bit to hex  
