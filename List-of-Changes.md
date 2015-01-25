@@ -1,5 +1,6 @@
 ## Core
 * **LuaJIT-1.1.8**  
+* **LuaJIT-2+** - see build instructions on how to install and build  
 * **Spawn Antifreeze** - less lags when large number of objects switch online. Credits to [alpet](https://github.com/alpet83/) who originally implemented this for SOC. Can be enabled/disabled with `SPAWN_ANTIFREEZE` build define.
 * **ECO Render** - restrict FPS in main menu and videos to prevent video card overheating. Credits to [alpet](https://github.com/alpet83/) who originally implemented this for SOC. Can be enabled/disabled with `ECO_RENDER` build define.
 * **VSync Fix** - functional R3 and R4 vsync by [avbaula](https://github.com/avbaula)
