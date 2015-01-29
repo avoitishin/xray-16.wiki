@@ -1,11 +1,9 @@
-## Work in progress  
-
-####Assumptions
+####Assumptions:
 By default, all libraries mentioned below (except Windows/DirectX SDK) are assumed to be in directory
 defined by `XRAY_16X_LIBS` environment variable.  
 Game root (will be referred in this guide by _$game_root$_) is assumed to be in directory defined by `XRAY_16X_GAME` environment variable.  
 Repository root where this code is cloned will be referred by _$engine_root$_     
-####Libraries  
+####Libraries:  
 To build X-Ray Engine you'll need following libraries:
 * OpenAutomate: https://developer.nvidia.com/openautomate
 * NVAPI: https://developer.nvidia.com/nvapi
@@ -49,3 +47,19 @@ https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z
 - Rename bin to bin_org
 - Create soft link to /gamedata in _$game_root$_:
   `$ mklink /D %XRAY_16X_GAME%gamedata $engine_root$\res\gamedata`  
+
+####Luajit 2+ Build Instructions:   
+**Note**: due to complexity of build configuration and recommendation from the author to use provided build batch file, I have decided not to port it to Visual Studio project and leave it independent.  
+- Checkout branch v2.1 into `$engine_root$\src\3rd party\luajit-2`   
+- Start Visual Studio developer command console and navigate to `$engine_root$\src\3rd party\luajit-2`   
+- Execute msvcbuild.bat which will build lua51.dll and lua51.lib binaries  
+- lua51.lib is required to build most of game projects so i recommend building Luajit as first step  
+- Copy lua51.dll to your   
+- msvcbuild.bat will also copy lua51.dll to your `$game_root$/bin_rel` folder so you don't have to do it manually
+- find code that reads `"\scripsts\\"` in your gulag_general.script and change it to `"scripts\\"`      
+
+####Luajit 1+ Build Instructions:     
+Use **Release_LuaJit_one** build configuration  
+
+####Notes:    
+Currently **Debug** build configuration is only configured for working branch. All other branches will fail if you try to build with Debug  
