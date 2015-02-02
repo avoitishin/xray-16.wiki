@@ -31,10 +31,10 @@
 
 #### Functions:
 **global** namespace  
-* `log(msg, ...)` - log msg and args
-* `flush()` - write log file to disk, will also flush lua log if `LUA_DEBUG_PRINT` is defined
-* `error_log(msg, ...)` - will: log msg and args, print callstack, crash the game
-* `print_stack()` - log callstack
+* `log(string)` - write to log  
+* `flush()` - write log file to disk
+* `error_log(string)` - will: write string to log, print callstack, and crash the game  
+* `print_stack()` - log callstack  
 * `CScriptIniFile reload_system_ini()` - reload system ini from scripts  
 
 **level** namespace  
