@@ -27,6 +27,7 @@
 * `item_to_slot(gameobject obj)` - also fires at new game and level changes  
 * `item_to_belt(gameobject obj)` - also fires at new game and level changes
 * `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback  
+* `actor_before_death(whoID)` - allow scripts to process actor condition and prevent actor's death or kill him if desired. **IMPORTANT**: if you wish to kill actor you need to call `db.actor:kill(level:object_by_id(whoID), true)` in `actor_before_death` callback, to ensure all objects are properly destroyed.  
 
 #### Functions:
 **global** namespace  
@@ -83,7 +84,8 @@ test functions for the game_object class. (eg: `obj:is_stalker()` )
 * `bool is_trader()`
 * `bool is_weapon()`
 * `bool is_weapon_gl()`
-* `bool is_weapon_magazined()`
+* `bool is_weapon_magazined()`  
+* `set_health_ex(float)` - directly set entity's health instead of going through health property which operates on delta  
 
 **ini_file** class  
 * `ini_file(string,bool bReadOnly = true)` -Exposed bReadOnly flag to allow writing
