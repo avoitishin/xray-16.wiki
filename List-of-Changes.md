@@ -6,7 +6,7 @@
 * **VSync Fix** - functional R3 and R4 vsync by [avbaula](https://github.com/avbaula)
 
 ## Visual
-* **sun direction fix** - corrects sun movement direction (E->W)  
+* **sun direction fix** - corrects sun movement direction (East to West)  
 * **sun config** - restores ability to control sun movement from configs (see Atmosfear for examples)     
 * **skybox stretch fix**
 * `r__actor_shadow` - actor shadow on/off  
