@@ -9,7 +9,7 @@ The original engine is used in S.T.A.L.K.E.R. Call of Pripyat game released by G
 
 
 ####Credits:
-**Disclaimer**: as its getting very tedious to give people credits for each specific tweak and feature, I would instead just try to list them here. Please keep in mind that in case you feel left out, just drop me a note and I will gladly add you to this list, provided you actually are original author.
+**_Disclaimer_**: as its getting very tedious to give people credits for each specific tweak and feature, I will try to list them here instead. Please keep in mind that if you feel left out, just drop me a note and I will gladly add you to below list, provided you are actually an original author.
 
 * GSC developers who created this monster   
 * nitrocaster   
