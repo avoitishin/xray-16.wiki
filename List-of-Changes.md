@@ -14,6 +14,7 @@
 * `r__detail_density` - expanded range of values to allow denser detail  
 * `r2_sun_near` - upper value increased to 150  
 * `r__geometry_lod` - upper value increased to 3.0   
+* **tree amplitude** - tree sway amount according to wind speed (aka LA). For best visuals, set `tree_amplitude_intensity`, `wind_direction`, and `wind_velocity` parameters for each weather config. Can be completely disabled with `TREE_WIND_EFFECT` define   
 
 ## Scripts
 
