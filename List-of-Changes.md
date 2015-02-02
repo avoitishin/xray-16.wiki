@@ -41,7 +41,7 @@
 **level** namespace  
 * `CScriptGameObject get_target_obj()` - get the target game_object at crosshair  
 * `float get_target_dist()` - get distance to the object at crosshair  
-* `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket to level (for example: can be used for script level changers)  
+* `void send(NET_Packet& P, bool bReliable = 0, bool bSequential = 1, bool bHighPriority = 0, bool bSendImmediately = 0)` - allow the ability to send netpacket (event) to level (for example: can be used for script level changers). This is very powerful event system used by the engine so please know what you are doing before using, most of the time same results can be achieved by other means.     
 * `spawn_item(section, position, level_vertex_id, parent_id, bool return_item)` - can spawn entities like bolts, phantoms, ammo, etc. which normally crash when using `alife():create()`    
 
 **alife_simulator** class
