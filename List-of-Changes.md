@@ -9,12 +9,12 @@
 * **sun direction fix** - corrects sun movement direction (East to West)  
 * **sun config** - restores ability to control sun movement from configs (see Atmosfear for examples)     
 * **skybox stretch fix**
-* `r__actor_shadow` - actor shadow on/off  
+* `r__actor_shadow` - actor shadow on/off.    
 * `r__detail_radius` - set detail draw radius (credits to **KD**)  
 * `r__detail_density` - expanded range of values to allow denser detail  
 * `r2_sun_near` - upper value increased to 150  
 * `r__geometry_lod` - upper value increased to 3.0   
-* **tree amplitude** - tree sway amount according to wind speed (aka LA). For best visuals, set `tree_amplitude_intensity`, `wind_direction`, and `wind_velocity` parameters for each weather config. Can be completely disabled with `TREE_WIND_EFFECT` define   
+* **tree amplitude** - tree sway amount according to wind speed (aka LA). For best visuals, set `tree_amplitude_intensity`, `wind_direction`, and `wind_velocity` parameters for each weather config. Can be completely disabled with `TREE_WIND_EFFECT` define.   
 
 ## Scripts
 
@@ -24,10 +24,10 @@
 * `key_hold(int key)` - disabled in build_config_defines.h. Only enable if needed  
 * `mouse_move(int x, int y)` - disabled in build_config_defines.h. Only enable if needed  
 * `mouse_wheel(int direction)` - direction is 120 for wheel up and -120 for wheel down
-* `item_to_ruck(gameobject obj)` - also fires at new game and level changes  
-* `item_to_slot(gameobject obj)` - also fires at new game and level changes  
-* `item_to_belt(gameobject obj)` - also fires at new game and level changes
-* `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback  
+* `item_to_ruck(gameobject obj)` - also fires at new game and level changes. TODO: prevent firing on new game and level changes?   
+* `item_to_slot(gameobject obj)` - also fires at new game and level changes. TODO: prevent firing on new game and level changes?  
+* `item_to_belt(gameobject obj)` - also fires at new game and level changes. TODO: prevent firing on new game and level changes?
+* `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback. TODO: don't send 0 power hits  
 * `actor_before_death(whoID)` - allow scripts to process actor condition and prevent actor's death or kill him if desired. **IMPORTANT**: if you wish to kill actor you need to call `db.actor:kill(level:object_by_id(whoID), true)` in `actor_before_death` callback, to ensure all objects are properly destroyed. Can also be used as proper Godmode instead of intercepting hits.    
 
 #### Functions:
