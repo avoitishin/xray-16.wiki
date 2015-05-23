@@ -45,7 +45,7 @@
 * `spawn_item(section, position, level_vertex_id, parent_id, bool return_item)` - can spawn entities like bolts, phantoms, ammo, etc. which normally crash when using `alife():create()`    
 
 **alife_simulator** class
-* `void teleport_object(id, game_vertex_id, level_vertex_id, position)` - teleport object. Can not be used to teleport actor  
+* `void teleport_object(id, game_vertex_id, level_vertex_id, position)` - teleport object; even to a new level. Can not be used to teleport actor  
 
 **net_packet** class  
 * `u32 r_begin()` - Works properly now and no longer necessary to use r_seek(2) as a workaround
