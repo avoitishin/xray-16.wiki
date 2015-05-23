@@ -28,7 +28,7 @@
 * `item_to_slot(gameobject obj)` - also fires at new game and level changes. TODO: prevent firing on new game and level changes?  
 * `item_to_belt(gameobject obj)` - also fires at new game and level changes. TODO: prevent firing on new game and level changes?
 * `hit(obj, amount, local_direction, who, bone_index)` - **actor** hit callback. TODO: don't send 0 power hits  
-* `actor_before_death(whoID)` - allow scripts to process actor condition and prevent actor's death or kill him if desired. **IMPORTANT**: if you wish to kill actor you need to call `db.actor:kill(level:object_by_id(whoID), true)` in `actor_before_death` callback, to ensure all objects are properly destroyed. Can also be used as proper Godmode instead of intercepting hits.    
+* `actor_before_death(whoID)` - allow scripts to process actor condition and prevent actor's death or kill him if desired. **IMPORTANT**: if you wish to kill actor you need to call `db.actor:kill(db.actor, true)` in `actor_before_death` callback, to ensure all objects are properly destroyed. Can also be used as proper Godmode instead of intercepting hits.    
 
 #### Functions:
 **global** namespace  
