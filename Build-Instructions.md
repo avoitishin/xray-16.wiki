@@ -50,7 +50,7 @@ https://dl.dropboxusercontent.com/u/63973281/dev/xray/xray-16-libraries.7z
 
 ####Luajit 2+ Build Instructions:   
 **Note**: due to complexity of build configuration and recommendation from the author to use provided build batch file, I have decided not to port it to Visual Studio project and leave it independent.  
-- Checkout branch v2.1 into `$engine_root$\src\3rd party\luajit-2`   
+- add submodule http://luajit.org/git/luajit-2.0.git to `$engine_root$\src\3rd party\luajit-2`(You may need to delete this directory first or it will say it already exists!`
 - Start Visual Studio developer command console and navigate to `$engine_root$\src\3rd party\luajit-2`   
 - Execute msvcbuild.bat which will build lua51.dll and lua51.lib binaries  
 - lua51.lib is required to build most of game projects so i recommend building Luajit as first step  
